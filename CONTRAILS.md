@@ -182,9 +182,11 @@ by shortwave cooling in this diagnostic.
 
 ## Vortex comparison
 
-The published Python implementation is preserved in `qaei/_vendor/`, with source
-and licensing attribution. `qaei/vortex_comparison.py` wraps its U2016, LU2025
-bisection and LU2025 analytical-fit versions, called one state at a time.
+`qaei/_vendor/lottermoser2025.py` is the original Python code from the
+[Lottermoser and Unterstrasser (2025) supplement](https://doi.org/10.5194/acp-25-7903-2025-supplement),
+which carries a [CC BY 4.0 notice](https://creativecommons.org/licenses/by/4.0/)
+with possible exceptions for individual components. `qaei/vortex_comparison.py`
+wraps its U2016, LU2025 bisection and LU2025 analytical-fit versions.
 
 Matching uses actual CoCiP SAC-stage ambient temperature, RHi, activated ice EI,
 stable stratification, aircraft mass, speed, air density and wingspan. Water
