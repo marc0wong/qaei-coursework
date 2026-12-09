@@ -1,0 +1,75 @@
+{
+  "status": "sample_complete",
+  "airline": "PREMIUM",
+  "aircraft": "Gulfstream G650ER",
+  "route": "Los Angeles\u2013Mykonos",
+  "year": 2019,
+  "sample_dates": [
+    "2019-01-05",
+    "2019-01-27",
+    "2019-02-08",
+    "2019-02-26",
+    "2019-03-16",
+    "2019-03-31",
+    "2019-04-06",
+    "2019-04-08",
+    "2019-05-08",
+    "2019-05-21",
+    "2019-06-21",
+    "2019-06-27",
+    "2019-07-11",
+    "2019-07-30",
+    "2019-08-25",
+    "2019-08-26",
+    "2019-09-21",
+    "2019-09-25",
+    "2019-10-20",
+    "2019-10-27",
+    "2019-11-10",
+    "2019-11-21",
+    "2019-12-14",
+    "2019-12-20"
+  ],
+  "cruise_altitude_ft": 41000.0,
+  "departure_utc": "09:00:00",
+  "completed_simulations": 96,
+  "annual_flights_per_fuel": 730,
+  "annual_estimate": {
+    "BAU": {
+      "estimate_EF_J": 3.7345895971097416e+16,
+      "estimate_CO2e_t": 11074.786386604375,
+      "sampling_standard_error_EF_J": 1.3815837810239922e+16,
+      "approximate_95pct_interval_CO2e_t": [
+        -9310.194824065149,
+        31459.767597273905
+      ],
+      "sample_warming_flights": 19,
+      "sample_cooling_flights": 5,
+      "sample_zero_flights": 24
+    },
+    "SAF": {
+      "estimate_EF_J": 2.349566679837924e+16,
+      "estimate_CO2e_t": 6967.552499055401,
+      "sampling_standard_error_EF_J": 8725738307588388.0,
+      "approximate_95pct_interval_CO2e_t": [
+        -9466.389624550784,
+        23401.494622661587
+      ],
+      "sample_warming_flights": 19,
+      "sample_cooling_flights": 5,
+      "sample_zero_flights": 24
+    }
+  },
+  "SAF_minus_BAU": {
+    "estimate_EF_J": -1.3850229172718176e+16,
+    "estimate_CO2e_t": -4107.233887548976,
+    "sampling_standard_error_EF_J": 5409494403260502.0,
+    "approximate_95pct_interval_CO2e_t": [
+      -9927.85184160982,
+      1713.3840665118673
+    ]
+  },
+  "weather": "Cached G650ER ARCO-ERA5 weather and radiation, cropped to the flight route",
+  "method": "Monthly mean of daily outbound-plus-return forcing, weighted by calendar days",
+  "uncertainty": "Approximate 95% intervals cover date sampling, using stratified finite-population variance and Satterthwaite degrees of freedom"
+}

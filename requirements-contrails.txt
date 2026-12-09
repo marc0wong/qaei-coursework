@@ -1,0 +1,9 @@
+# Separate environment; do not install into the working T1/T2 environment.
+pycontrails==0.66.1
+gcsfs
+zarr
+scipy
+netCDF4
+matplotlib
+pytest
+pyproj

@@ -1,0 +1,238 @@
+{
+  "status": "complete",
+  "aircraft": "Gulfstream G650ER",
+  "archive": "LONG",
+  "fuel": "BAU",
+  "test_altitude_m": 10000,
+  "baseline_altitude_m": 13716.0,
+  "method": "Change only altitude on the same 24 outbound BAU cases; mirror outbound forcing to represent return flights in every annual estimate in this file.",
+  "statistics": {
+    "archive": {
+      "estimate_EF_J": 4.847164728316343e+17,
+      "estimate_CO2e_t": 143740.8650962118,
+      "sampling_standard_error_EF_J": 5.723132702470942e+16,
+      "approximate_95pct_interval_CO2e_t": [
+        100493.38706670875,
+        186988.34312571486
+      ],
+      "mean_absolute_gap_to_archive_t": 0.0,
+      "sign_agreement_with_archive": 24
+    },
+    "baseline": {
+      "estimate_EF_J": 526387853134.25275,
+      "estimate_CO2e_t": 0.15609835775467196,
+      "sampling_standard_error_EF_J": 490980174353.53503,
+      "approximate_95pct_interval_CO2e_t": [
+        -1.687431167904253,
+        1.999627883413597
+      ],
+      "mean_absolute_gap_to_archive_t": 218.40861117657198,
+      "sign_agreement_with_archive": 1
+    },
+    "at_probe_altitude": {
+      "estimate_EF_J": 2.8133804089541414e+17,
+      "estimate_CO2e_t": 83429.74841877708,
+      "sampling_standard_error_EF_J": 4.414792795250591e+16,
+      "approximate_95pct_interval_CO2e_t": [
+        46329.05261277117,
+        120530.44422478299
+      ],
+      "mean_absolute_gap_to_archive_t": 152.0558148416436,
+      "sign_agreement_with_archive": 17
+    }
+  },
+  "cases": [
+    {
+      "date": "2019-01-05",
+      "CO2e_t": {
+        "archive": 117.249294853305,
+        "baseline": 0.0,
+        "at_probe_altitude": 10.40224596911503
+      }
+    },
+    {
+      "date": "2019-01-27",
+      "CO2e_t": {
+        "archive": 225.0163880480161,
+        "baseline": 0.0,
+        "at_probe_altitude": 204.26492109728824
+      }
+    },
+    {
+      "date": "2019-02-08",
+      "CO2e_t": {
+        "archive": 139.3468476120273,
+        "baseline": 0.0,
+        "at_probe_altitude": 101.67895099564227
+      }
+    },
+    {
+      "date": "2019-02-26",
+      "CO2e_t": {
+        "archive": -24.91513881889352,
+        "baseline": 0.0001271351588019742,
+        "at_probe_altitude": 122.98085952916033
+      }
+    },
+    {
+      "date": "2019-03-16",
+      "CO2e_t": {
+        "archive": -129.07132927551706,
+        "baseline": 0.0,
+        "at_probe_altitude": 214.94636380738953
+      }
+    },
+    {
+      "date": "2019-03-31",
+      "CO2e_t": {
+        "archive": -79.08023955067544,
+        "baseline": 0.0,
+        "at_probe_altitude": 150.6314199332557
+      }
+    },
+    {
+      "date": "2019-04-06",
+      "CO2e_t": {
+        "archive": 677.8448248530789,
+        "baseline": 0.0,
+        "at_probe_altitude": 261.01424004221684
+      }
+    },
+    {
+      "date": "2019-04-08",
+      "CO2e_t": {
+        "archive": 588.302920517411,
+        "baseline": 0.0,
+        "at_probe_altitude": 253.79486665160184
+      }
+    },
+    {
+      "date": "2019-05-08",
+      "CO2e_t": {
+        "archive": 253.89669306920638,
+        "baseline": 0.0,
+        "at_probe_altitude": 239.81171113150495
+      }
+    },
+    {
+      "date": "2019-05-21",
+      "CO2e_t": {
+        "archive": -10.988403691732197,
+        "baseline": 0.0,
+        "at_probe_altitude": -1.2945803892856935
+      }
+    },
+    {
+      "date": "2019-06-21",
+      "CO2e_t": {
+        "archive": 98.18442468193332,
+        "baseline": 0.0,
+        "at_probe_altitude": 71.3877221565182
+      }
+    },
+    {
+      "date": "2019-06-27",
+      "CO2e_t": {
+        "archive": 185.3707042494005,
+        "baseline": 0.0,
+        "at_probe_altitude": -10.777845740782436
+      }
+    },
+    {
+      "date": "2019-07-11",
+      "CO2e_t": {
+        "archive": 178.0225419418238,
+        "baseline": 6.642489999775669e-05,
+        "at_probe_altitude": 62.45813898976215
+      }
+    },
+    {
+      "date": "2019-07-30",
+      "CO2e_t": {
+        "archive": 284.9592161928762,
+        "baseline": 0.0,
+        "at_probe_altitude": 12.38772525131583
+      }
+    },
+    {
+      "date": "2019-08-25",
+      "CO2e_t": {
+        "archive": -0.9786923793857012,
+        "baseline": 0.004854174238976975,
+        "at_probe_altitude": -5.979419391901991
+      }
+    },
+    {
+      "date": "2019-08-26",
+      "CO2e_t": {
+        "archive": 107.70335241952458,
+        "baseline": 0.0,
+        "at_probe_altitude": -4.567098055750413
+      }
+    },
+    {
+      "date": "2019-09-21",
+      "CO2e_t": {
+        "archive": 101.20206332652506,
+        "baseline": 0.0,
+        "at_probe_altitude": 4.692548805674743
+      }
+    },
+    {
+      "date": "2019-09-25",
+      "CO2e_t": {
+        "archive": 203.1669349145901,
+        "baseline": 0.0,
+        "at_probe_altitude": 6.780906359442662
+      }
+    },
+    {
+      "date": "2019-10-20",
+      "CO2e_t": {
+        "archive": -1.4671294992923993,
+        "baseline": 0.0,
+        "at_probe_altitude": 96.36264989582027
+      }
+    },
+    {
+      "date": "2019-10-27",
+      "CO2e_t": {
+        "archive": 330.3718636407527,
+        "baseline": 0.0,
+        "at_probe_altitude": 55.21129779589581
+      }
+    },
+    {
+      "date": "2019-11-10",
+      "CO2e_t": {
+        "archive": 566.9420139089424,
+        "baseline": 0.0,
+        "at_probe_altitude": 265.6554978356569
+      }
+    },
+    {
+      "date": "2019-11-21",
+      "CO2e_t": {
+        "archive": 707.6223855462531,
+        "baseline": 0.0,
+        "at_probe_altitude": 534.2295899166394
+      }
+    },
+    {
+      "date": "2019-12-14",
+      "CO2e_t": {
+        "archive": 17.44220785671902,
+        "baseline": 0.0,
+        "at_probe_altitude": 0.0
+      }
+    },
+    {
+      "date": "2019-12-20",
+      "CO2e_t": {
+        "archive": 212.65614250534833,
+        "baseline": 0.0,
+        "at_probe_altitude": 111.6855253615122
+      }
+    }
+  ]
+}

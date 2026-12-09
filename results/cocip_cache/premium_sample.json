@@ -1,0 +1,767 @@
+{
+  "airline": "PREMIUM",
+  "inputs": {
+    "aircraft": "Gulfstream G650ER",
+    "icao_type": "GLF6",
+    "engine": {
+      "name": "Rolls-Royce BR700-725A1-12",
+      "uid": "01P11BR016",
+      "n_eng": 2,
+      "bypass_ratio": 4.4,
+      "opr": 26.2,
+      "rated_thrust_n": 75700.0,
+      "fuel_flow_kg_s": [
+        0.789,
+        0.65,
+        0.221,
+        0.085
+      ],
+      "nox_g_kg": [
+        16.92,
+        13.32,
+        7.81,
+        3.38
+      ],
+      "nvpm_mass_mg_kg": [
+        216.7,
+        227.3,
+        20.8,
+        22.4
+      ],
+      "nvpm_number_per_kg": [
+        1130000000000000.0,
+        1650000000000000.0,
+        1090000000000000.0,
+        1340000000000000.0
+      ]
+    },
+    "data_name": "LONG",
+    "origin": [
+      33.942499999999995,
+      -118.40805555555556
+    ],
+    "destination": [
+      37.434999999999995,
+      25.348055555555554
+    ],
+    "mtow_kg": 47000.0,
+    "fuel_max_kg": 21900.0,
+    "seats": 19,
+    "load_factor": 0.6,
+    "mach": 0.88,
+    "L_over_D": 17.0,
+    "wingspan_m": 30.35,
+    "ceiling_ft": 51000.0,
+    "range_m": 13900000.0,
+    "cruise_alt_ft": 45000.0,
+    "flights_per_year": 730,
+    "humidity_q": 0.0,
+    "include_reserve": false,
+    "reserve_kg": 0.0,
+    "lhv_j_kg": 43200000.0,
+    "eta": 0.3,
+    "nvpm_interp": "linear"
+  },
+  "settings": {
+    "pycontrails": "0.66.1",
+    "dt_min": 30,
+    "max_age_h": 20,
+    "max_altitude_m": 16000.0,
+    "pressure_levels_hpa": [
+      70,
+      100,
+      125,
+      150,
+      175,
+      200,
+      225,
+      250,
+      300,
+      350,
+      400
+    ],
+    "departure_utc": "09:00:00",
+    "buffer_deg": 20.0,
+    "humidity_rhi_adj": 0.95,
+    "process_emissions": false,
+    "aircraft_performance": null,
+    "unterstrasser_ice_survival_fraction": false,
+    "ei_h2o": 1.24,
+    "waypoint_seconds": 60,
+    "arco_transport": "public_https"
+  },
+  "signatures": {
+    "BAU": "8a40e155bf99488da6a0c5050e329ef6e2d4f4f737b65d74f0d9abd26a87249a",
+    "SAF": "7f8ec90c50e5d581a473acc0066d2072bd0b983d7327dfb7c9f68cef7351023c"
+  },
+  "sampling": "Uniform random days without replacement within each calendar month",
+  "seed": 2019,
+  "status": "sample_complete",
+  "year": 2019,
+  "sample_dates": [
+    "2019-01-05",
+    "2019-01-27",
+    "2019-02-08",
+    "2019-02-26",
+    "2019-03-16",
+    "2019-03-31",
+    "2019-04-06",
+    "2019-04-08",
+    "2019-05-08",
+    "2019-05-21",
+    "2019-06-21",
+    "2019-06-27",
+    "2019-07-11",
+    "2019-07-30",
+    "2019-08-25",
+    "2019-08-26",
+    "2019-09-21",
+    "2019-09-25",
+    "2019-10-20",
+    "2019-10-27",
+    "2019-11-10",
+    "2019-11-21",
+    "2019-12-14",
+    "2019-12-20"
+  ],
+  "completed_simulations": 96,
+  "annual_flights_per_fuel": 730,
+  "cruise_altitude_ft": 45000,
+  "departure_utc": "09:00:00",
+  "annual_estimate": {
+    "BAU": {
+      "estimate_EF_J": -5090934287058.282,
+      "estimate_CO2e_t": -1.5096976058907432,
+      "approximate_95pct_interval_EF_J": [
+        -69842377286199.87,
+        59660508712083.305
+      ],
+      "approximate_95pct_interval_CO2e_t": [
+        -20.71149691457152,
+        17.692101702790033
+      ],
+      "sampling_standard_error_EF_J": 5150929295950.446,
+      "effective_degrees_of_freedom": 1.0045561588505323,
+      "sample_warming_flights": 3,
+      "annual_warming_pct": 6.164383561643835,
+      "sample_cooling_flights": 2,
+      "annual_cooling_pct": 4.041095890410959,
+      "sample_zero_flights": 43,
+      "annual_zero_pct": 89.79452054794521
+    },
+    "SAF": {
+      "estimate_EF_J": -2926516220598.968,
+      "estimate_CO2e_t": -0.867847487851125,
+      "approximate_95pct_interval_EF_J": [
+        -40524174362754.734,
+        34671141921556.797
+      ],
+      "approximate_95pct_interval_CO2e_t": [
+        -12.017293008804746,
+        10.281598033102494
+      ],
+      "sampling_standard_error_EF_J": 3018128272476.2485,
+      "effective_degrees_of_freedom": 1.0084525890090794,
+      "sample_warming_flights": 3,
+      "annual_warming_pct": 6.164383561643835,
+      "sample_cooling_flights": 2,
+      "annual_cooling_pct": 4.041095890410959,
+      "sample_zero_flights": 43,
+      "annual_zero_pct": 89.79452054794521
+    }
+  },
+  "SAF_minus_BAU": {
+    "estimate_EF_J": 2164418066459.316,
+    "estimate_CO2e_t": 0.6418501180396187,
+    "approximate_95pct_interval_EF_J": [
+      -24879527639699.53,
+      29208363772618.164
+    ],
+    "approximate_95pct_interval_CO2e_t": [
+      -7.3779312785140565,
+      8.661631514593294
+    ],
+    "sampling_standard_error_EF_J": 2133882298971.0508,
+    "effective_degrees_of_freedom": 1.0010890034967674
+  },
+  "method": "Average the outbound-plus-return daily total of the two randomly selected dates within each month, multiply by the number of days in that month and sum across months.",
+  "uncertainty": "Approximate design-based 95% t intervals use stratified finite-population sampling variance and Satterthwaite degrees of freedom. They cover date sampling only. With two dates per month, rare large effects and overall model uncertainty are poorly captured.",
+  "flights": [
+    {
+      "date": "2019-01-05",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-01-05",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-01-05",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-01-05",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-01-27",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-01-27",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-01-27",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": -569833041.1005846
+    },
+    {
+      "date": "2019-01-27",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": -431823168.38562113
+    },
+    {
+      "date": "2019-02-08",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-02-08",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-02-08",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-02-08",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-02-26",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 428719457.79743826
+    },
+    {
+      "date": "2019-02-26",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 431299565.05937284
+    },
+    {
+      "date": "2019-02-26",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": -381806842963.4536
+    },
+    {
+      "date": "2019-02-26",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": -223678588847.19553
+    },
+    {
+      "date": "2019-03-16",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-03-16",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-03-16",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-03-16",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-03-31",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-03-31",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-03-31",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-03-31",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-04-06",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-04-06",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-04-06",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-04-06",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-04-08",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-04-08",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-04-08",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-04-08",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-05-08",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-05-08",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-05-08",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-05-08",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-05-21",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-05-21",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-05-21",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-05-21",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-06-21",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-06-21",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-06-21",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-06-21",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-06-27",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-06-27",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-06-27",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-06-27",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-07-11",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 223995056.75408092
+    },
+    {
+      "date": "2019-07-11",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 215618217.09256735
+    },
+    {
+      "date": "2019-07-11",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-07-11",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-07-30",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-07-30",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-07-30",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-07-30",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-08-25",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 16369027792.14671
+    },
+    {
+      "date": "2019-08-25",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 13051419748.127773
+    },
+    {
+      "date": "2019-08-25",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-08-25",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-08-26",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-08-26",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-08-26",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-08-26",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-09-21",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-09-21",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-09-21",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-09-21",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-09-25",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-09-25",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-09-25",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-09-25",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-10-20",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-10-20",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-10-20",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-10-20",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-10-27",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-10-27",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-10-27",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-10-27",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-11-10",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-11-10",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-11-10",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-11-10",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-11-21",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-11-21",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-11-21",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-11-21",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-12-14",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-12-14",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-12-14",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-12-14",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-12-20",
+      "direction": "outbound",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-12-20",
+      "direction": "outbound",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-12-20",
+      "direction": "return",
+      "scenario": "BAU",
+      "EF_J": 0.0
+    },
+    {
+      "date": "2019-12-20",
+      "direction": "return",
+      "scenario": "SAF",
+      "EF_J": 0.0
+    }
+  ]
+}

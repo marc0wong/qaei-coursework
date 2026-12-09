@@ -1,0 +1,26 @@
+# Local tools and environments
+.tools/
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+.pytest_tmp*/
+*.py[cod]
+
+# Coursework input data must not be committed.
+*.nc
+*.nc4
+*.npz
+*.pdf
+*.zip
+*.log
+Emissions/
+GC_Output/
+QAEI_Contrails/
+Results_Basic/
+Results_Advanced/
+T2_results/
+T3_results/
+T3_*_results/
+T1_results.json
+/QAEI_Submission_Codebase/
