@@ -40,8 +40,8 @@ COASTLINE_URL = "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_coa
 NOX_GWP_BASIS = "NO2"
 # Basic impact and valuation inputs, from Tutorial 4 and the coding brief.
 NOX_GWP100 = 34.7  # kg CO2e per kg NOx on the NO2 mass basis
+MORTALITY_POPULATION_FRACTION_30_PLUS = 0.65  # Both pollutants, Tutorial 4
 PM25_MORTALITY_RELATIVE_RISK_PER_UG_M3 = 1.01
-PM25_POPULATION_FRACTION_30_PLUS = 0.65
 PM25_ALL_CAUSE_MORTALITY_RATE = 0.007
 O3_MORTALITY_RELATIVE_RISK_PER_10_PPBV = 1.14
 O3_RESPIRATORY_MORTALITY_RATE = 490e-6

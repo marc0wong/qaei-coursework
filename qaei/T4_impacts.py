@@ -22,14 +22,15 @@ def _attributable_deaths(concentration, population, beta, baseline_rate):
 def pm25_to_morts(delta_pm_ugm3, pop):
     """Return annual PM2.5-attributable deaths from changes in µg/m³."""
     beta = math.log(C.PM25_MORTALITY_RELATIVE_RISK_PER_UG_M3)
-    baseline_rate = C.PM25_POPULATION_FRACTION_30_PLUS * C.PM25_ALL_CAUSE_MORTALITY_RATE
+    baseline_rate = C.MORTALITY_POPULATION_FRACTION_30_PLUS * C.PM25_ALL_CAUSE_MORTALITY_RATE
     return _attributable_deaths(delta_pm_ugm3, pop, beta, baseline_rate)
 
 
 def o3_to_morts(delta_o3_ppbv, pop):
     """Return annual ozone-attributable deaths from changes in ppbv."""
     beta = math.log(C.O3_MORTALITY_RELATIVE_RISK_PER_10_PPBV) / 10
-    return _attributable_deaths(delta_o3_ppbv, pop, beta, C.O3_RESPIRATORY_MORTALITY_RATE)
+    baseline_rate = C.MORTALITY_POPULATION_FRACTION_30_PLUS * C.O3_RESPIRATORY_MORTALITY_RATE
+    return _attributable_deaths(delta_o3_ppbv, pop, beta, baseline_rate)
 
 
 def health_impact(atmos):

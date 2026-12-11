@@ -54,8 +54,9 @@ CoCiP environment skip when those inputs or dependencies are absent.
 
 ### T4 valuation and assumptions
 
-- Mortality is calculated cell by cell with population counts. T4 uses
-  annual-mean ozone in ppbv as a proxy for MDA8 and annual-mean PM₂.₅ in µg/m³.
+- Mortality is calculated cell by cell using 65% of each cell's population
+  as the share aged 30 or over for both pollutants. T4 uses annual-mean ozone
+  in ppbv as a proxy for MDA8 and annual-mean PM₂.₅ in µg/m³.
   The air-quality valuation covers the existing NOₓ-driven responses.
 - Climate damages use signed tonnes CO₂e and the Tutorial 4 value of
   **$226 per tonne** in 2024 USD. The NOₓ factor is **34.7 kg CO₂e per kg

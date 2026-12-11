@@ -12,7 +12,7 @@ from qaei import T3_contrails as T3, T4_impacts as T4
 
 def test_population_response_and_unit_conversion():
     assert T4.pm25_to_morts([12e-6], [8.2e9]) == pytest.approx(4.455, abs=0.001)
-    assert T4.o3_to_morts([10], [1e6]) == pytest.approx(68.6)
+    assert T4.o3_to_morts([10], [1e6]) == pytest.approx(44.59)
     atmos = SimpleNamespace(
         dO3_sfc_molmol=np.array([10e-9, -2e-9]),
         dPM_sfc_kgm3=np.array([0., -2e-9]),
@@ -76,5 +76,7 @@ def test_coursework_outputs(tmp_path):
     for scenario in ("BAU", "SAF"):
         for key in ("fuel_burn_kg", "deaths_O3_per_yr", "deaths_PM25_per_yr"):
             assert basic[scenario][key] == advanced[scenario][key]
-    assert basic["SAF"]["net_benefit_USD"] == pytest.approx(4_808_828.33)
-    assert advanced["SAF"]["net_benefit_USD"] == pytest.approx(-7_969_484.997)
+    assert basic["BAU"]["deaths_O3_per_yr"] == pytest.approx(0.544214535314)
+    assert basic["SAF"]["deaths_O3_per_yr"] == pytest.approx(0.517003804448)
+    assert basic["SAF"]["net_benefit_USD"] == pytest.approx(4_619_389.84)
+    assert advanced["SAF"]["net_benefit_USD"] == pytest.approx(-8_158_923.49)
